@@ -1,3 +1,12 @@
+## 0.5.2
+
+- Replaced deprecated `package:flutter/material.dart` imports in the package
+  library with `package:flutter/widgets.dart` for Flutter 3.47+ and 3.50+
+  compatibility and full pub.dev static analysis score.
+- Migrated the example showcase to `package:material_ui` on Flutter 3.50.1 and
+  added unified renderer performance regression tests.
+- No public API changes.
+
 ## 0.5.1
 
 - Updated the bundled AI agent skill for Dart Skills CLI 1.0: renamed it to
