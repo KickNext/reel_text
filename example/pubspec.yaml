@@ -9,10 +9,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_svg: ^2.3.0
+  flutter_svg: ^2.5.1
   google_fonts: ^9.0.0
   http: ^1.6.0
-  material_ui: ^1.11.1
+  material_ui: ^1.12.0
   reel_text:
     path: ..
   shared_preferences: ^2.5.6
